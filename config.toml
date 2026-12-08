@@ -1,0 +1,16 @@
+[server]
+headless = true
+enableXsrfProtection = true
+
+[browser]
+gatherUsageStats = false
+
+[theme]
+base = "light"
+primaryColor = "#0b6e8a"
+backgroundColor = "#f6f9fa"
+secondaryBackgroundColor = "#e4eef1"
+textColor = "#16303a"
+
+[client]
+toolbarMode = "minimal"
